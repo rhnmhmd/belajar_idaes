@@ -1,4 +1,4 @@
-#Belajar mandiri 11:17 16/12/2026
+#Belajar mandiri 11:17 16/12/2026_rhn
 
 #variabel
 power_output = 235

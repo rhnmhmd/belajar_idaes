@@ -1,0 +1,82 @@
+1. Apa itu Optimization?
+
+Optimization adalah proses mencari solusi terbaik dari sejumlah kemungkinan solusi berdasarkan tujuan dan batasan tertentu.
+
+Contoh sederhana di pembangkit:
+
+Misalnya kita memiliki dua unit pembangkit:
+- GT A menghasilkan listrik dengan biaya Rp1.000/kWh.
+- GT B menghasilkan listrik dengan biaya Rp1.500/kWh.
+Kita ingin memenuhi kebutuhan listrik sebesar 100 MW dengan biaya produksi seminimal mungkin.
+
+Pertanyaannya:
+
+Berapa MW yang sebaiknya diproduksi GT A dan GT B agar kebutuhan listrik terpenuhi dengan biaya paling rendah?
+
+Itulah masalah optimasi.
+
+
+2. Mengenal tiga komponen utama optimasi
+
+01-Decision Variables
+Variabel keputusan
+
+Besaran yang ingin kita tentukan nilainya.
+
+Contoh:
+- \(P_A\) = daya keluaran GT A (MW)
+- \(P_B\) = daya keluaran GT B (MW)
+
+02  Objective Function
+Fungsi tujuan
+
+Hal yang ingin kita optimalkan.
+
+Contoh: meminimalkan biaya produksi.
+\[
+\min Z = 1000P_A + 1500P_B
+\]
+
+
+03 Constraints
+Batasan
+
+Ketentuan yang wajib dipenuhi oleh solusi.
+
+Contoh: total produksi harus memenuhi kebutuhan 100 MW.
+\[
+P_A+P_B\geq100
+\]
+
+
+
+3. Menyusun model matematis'
+
+Kita gunakan data ilustratif berikut, bukan data aktual PLTGU Priok.
+Parameter	GT A	GT B
+Biaya produksi	1.000	1.500
+Minimum output	0 MW	0 MW
+Maximum output	80 MW	70 MW
+Model optimasinya:
+
+Objective Function
+\[
+\min Z=1000P_A+1500P_B
+\]
+
+Constraints
+
+Kebutuhan daya:
+\[
+P_A+P_B\geq100
+\]
+
+Kapasitas GT A:
+\[
+0\leq P_A\leq80
+\]
+
+Kapasitas GT B:
+\[
+0\leq P_B\leq70
+\]
