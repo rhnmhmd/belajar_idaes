@@ -1,2 +1,2 @@
-# belajar_ideas
-Belajar IDEAS yang memuar python fudamentals, Pyomo Fudamentals, dan IDEAS fudamentals
+# belajar_idaes
+Belajar IDAES yang memuar python fudamentals, Pyomo Fudamentals, dan IDAES fudamentals
